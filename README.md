@@ -100,8 +100,7 @@ version — they ship together).
   "imageRepository": "registry.goldenhelix.com/public/vsagent",
   "minServerVersion": "3.1.0",
   "versions": [
-    { "label": "v0.6.3 (latest)", "tag": "v0.6.3", "default": true },
-    { "label": "v0.6.2", "tag": "v0.6.2" }
+    { "label": "1.0.0 (latest)", "tag": "1.0.0", "default": true }
   ]
 }
 ```
