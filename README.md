@@ -76,8 +76,8 @@ Each version pins a concrete image. Either:
 - share `imageRepository` on the entry and give each version a `tag` (pin =
   `imageRepository:tag`) — used by **VSAgent**; or
 - give each version a full `image` when the repository itself changes across
-  versions — used by **IGV** (`ghdesktop-igv:2.19.7` vs
-  `ghdesktop-igv3:3.0.0-beta.1`), consolidating what used to be two entries into
+  versions — used by **IGV** (`ghdesktop-igv:2.19.9` vs
+  `ghdesktop-igv3:3.0.0-beta.9`), consolidating what used to be two entries into
   one version-selectable app.
 
 The chosen version is pinned into the workspace `${imageVar}` and resolved at
