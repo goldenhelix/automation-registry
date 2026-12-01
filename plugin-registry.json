@@ -1,6 +1,6 @@
 {
   "manifestVersion": "1.0",
-  "lastUpdated": "2026-10-08",
+  "lastUpdated": "2026-12-01",
   "plugins": [
     {
       "name": "VSClinical Cancer KB",
@@ -11,8 +11,7 @@
       "imageRepository": "registry.goldenhelix.com/public/cancerkb",
       "minServerVersion": "3.1.0",
       "versions": [
-        { "label": "2026-10-08 (latest)", "tag": "2026-10-08", "default": true },
-        { "label": "2026-07-30", "tag": "2026-07-30" }
+        { "label": "3.1.0 (latest)", "tag": "3.1.0", "default": true }
       ]
     }
   ],
