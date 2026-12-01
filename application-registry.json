@@ -51,7 +51,8 @@
       "imageVar": "ONLYOFFICE_DOCKER_IMAGE",
       "imageRepository": "registry.goldenhelix.com/public/ghdesktop-onlyoffice",
       "versions": [
-        { "label": "8.3.3", "tag": "8.3.3", "default": true }
+        { "label": "10.0.0 (latest)", "tag": "10.0.0", "default": true },
+        { "label": "8.3.3", "tag": "8.3.3" }
       ]
     }
   ],
